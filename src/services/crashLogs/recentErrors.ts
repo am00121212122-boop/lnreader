@@ -7,6 +7,7 @@ export type NonFatalErrorSource =
   | 'js.unhandled'
   | 'reader.infiniteScroll'
   | 'reader.loadChapter'
+  | 'reader.translateChapter'
   | 'reader.ttsTransition';
 
 const TRUNCATION_SUFFIX = '... [truncated]';

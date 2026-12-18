@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { ScrollView, StyleSheet, View } from 'react-native';
 import {
   Button,
@@ -166,16 +166,22 @@ const SettingsTranslationScreen = ({
           that Google can change or block at any time.
         </Text>
 
-        <Text style={[styles.heading, { color: theme.primary }]}>Languages</Text>
+        <Text style={[styles.heading, { color: theme.primary }]}>
+          Languages
+        </Text>
         <TextField
           label="Source language (auto = detect)"
           value={settings.sourceLanguage}
-          onChangeText={value => updateSettings({ sourceLanguage: value.trim() })}
+          onChangeText={value =>
+            updateSettings({ sourceLanguage: value.trim() })
+          }
         />
         <TextField
           label="Target language code (fa = Persian)"
           value={settings.targetLanguage}
-          onChangeText={value => updateSettings({ targetLanguage: value.trim() })}
+          onChangeText={value =>
+            updateSettings({ targetLanguage: value.trim() })
+          }
         />
 
         {settings.provider === 'libreTranslate' ? (
@@ -187,7 +193,9 @@ const SettingsTranslationScreen = ({
               label="Server URL"
               placeholder="https://your-server.example"
               value={settings.libreTranslateUrl}
-              onChangeText={value => updateSettings({ libreTranslateUrl: value })}
+              onChangeText={value =>
+                updateSettings({ libreTranslateUrl: value })
+              }
             />
             <TextField
               label="API key (only if the server needs one)"
